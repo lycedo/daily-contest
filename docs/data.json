@@ -1,12 +1,19 @@
 {
-    "last_updated": "2026-12-02 19:53:27",
+    "last_updated": "2026-12-03 23:28:09",
     "contests": [
         {
-            "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집신규SPECIAL",
-            "organ": "아이들과미래재단",
+            "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집SPECIAL",
+            "organ": "청소년그루터기재단",
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112688"
+        },
+        {
+            "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전SPECIAL",
+            "organ": "한국벤처투자",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112682"
         },
         {
             "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AISPECIALIDEA",
@@ -51,13 +58,6 @@
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=111880"
         },
         {
-            "title": "제1회 중앙일보 어린이 미술대회SPECIAL",
-            "organ": "중앙일보",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=111838"
-        },
-        {
             "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!SPECIAL",
             "organ": "교정의 신",
             "date": "기한없음",
@@ -100,11 +100,11 @@
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=109966"
         },
         {
-            "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전신규",
-            "organ": "개똥이네 놀이터",
+            "title": "제2회 달리 그림책&동화책 공모전신규",
+            "organ": "달리출판사",
             "date": "기한없음",
             "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112687"
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112724"
         }
     ]
 }
