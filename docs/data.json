@@ -1,6 +1,13 @@
 {
-    "last_updated": "2026-12-03 23:28:09",
+    "last_updated": "2026-12-04 12:43:48",
     "contests": [
+        {
+            "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전신규SPECIAL",
+            "organ": "경상북도",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112732"
+        },
         {
             "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집SPECIAL",
             "organ": "청소년그루터기재단",
@@ -98,13 +105,6 @@
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=109966"
-        },
-        {
-            "title": "제2회 달리 그림책&동화책 공모전신규",
-            "organ": "달리출판사",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112724"
         }
     ]
 }
