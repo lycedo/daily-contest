@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-06 05:34:27",
+    "last_updated": "2026-12-07 05:56:21",
     "contests": [
         {
             "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전SPECIAL",
@@ -28,13 +28,6 @@
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112589"
-        },
-        {
-            "title": "2027 Sunny Scholar 6기 모집 - Deep Dive into Social ProblemsSPECIAL",
-            "organ": "SK행복나눔재단",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112374"
         },
         {
             "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전SPECIALIDEA",
@@ -105,6 +98,13 @@
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=109966"
+        },
+        {
+            "title": "2027년 제12대 금천구 청소년의회 의원 모집신규",
+            "organ": "금천구",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112751"
         }
     ]
 }
