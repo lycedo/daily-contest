@@ -1,6 +1,13 @@
 {
-    "last_updated": "2026-12-07 05:56:21",
+    "last_updated": "2026-12-08 09:37:40",
     "contests": [
+        {
+            "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!신규SPECIAL",
+            "organ": "모두출판",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112768"
+        },
         {
             "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전SPECIAL",
             "organ": "경상북도",
@@ -65,13 +72,6 @@
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=111812"
         },
         {
-            "title": "제5회 청소년창작영상제 숏폼 공모전SPECIAL",
-            "organ": "미래엔",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=111331"
-        },
-        {
             "title": "2026 제1회 KIBE 융합디자인 공모전SPECIAL",
             "organ": "(사)한국녹색플랜연구원",
             "date": "기한없음",
@@ -100,11 +100,11 @@
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=109966"
         },
         {
-            "title": "2027년 제12대 금천구 청소년의회 의원 모집신규",
-            "organ": "금천구",
+            "title": "[전국] 아름다운가게 대학생 자원봉사자 모집신규",
+            "organ": "재단법인 아름다운가게",
             "date": "기한없음",
             "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112751"
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112777"
         }
     ]
 }
