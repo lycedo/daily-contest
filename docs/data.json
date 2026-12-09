@@ -1,19 +1,12 @@
 {
-    "last_updated": "2026-12-08 09:37:40",
+    "last_updated": "2026-12-09 09:19:26",
     "contests": [
         {
-            "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!신규SPECIAL",
+            "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!SPECIAL",
             "organ": "모두출판",
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112768"
-        },
-        {
-            "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전SPECIAL",
-            "organ": "경상북도",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112732"
         },
         {
             "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집SPECIAL",
@@ -100,11 +93,18 @@
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=109966"
         },
         {
-            "title": "[전국] 아름다운가게 대학생 자원봉사자 모집신규",
-            "organ": "재단법인 아름다운가게",
+            "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회신규",
+            "organ": "한국기술교육대학교 앵커사업단",
             "date": "기한없음",
             "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112777"
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112805"
+        },
+        {
+            "title": "2차 사랑의 열매 공모사업 마음한켠 또토링 멘토 모집신규",
+            "organ": "월곡청소년센터",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112802"
         }
     ]
 }
