@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-13 11:26:31",
+    "last_updated": "2026-12-14 12:10:36",
     "contests": [
         {
             "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!SPECIAL",
@@ -30,11 +30,18 @@
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112589"
         },
         {
-            "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전SPECIALIDEA",
-            "organ": "(주)아캐인",
+            "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전SPECIAL",
+            "organ": "밝은성모안과의원",
             "date": "기한없음",
             "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112343"
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112262"
+        },
+        {
+            "title": "제1회 ALONA 웹소설 공모전SPECIAL",
+            "organ": "알로나",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112240"
         },
         {
             "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)SPECIAL",
@@ -93,18 +100,11 @@
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=109966"
         },
         {
-            "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
-            "organ": "청년장애인 창업공유대학(12개 대학)",
+            "title": "제7회 고양무빙이미지페스티벌 서포터즈 모집신규",
+            "organ": "롱메트라지필름",
             "date": "기한없음",
             "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112862"
-        },
-        {
-            "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
-            "organ": "무신사스튜디오",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112853"
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112868"
         }
     ]
 }
