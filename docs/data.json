@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17 04:28:37",
+    "last_updated": "2026-12-18 03:45:36",
     "contests": [
         {
             "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!SPECIAL",
@@ -28,6 +28,13 @@
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112589"
+        },
+        {
+            "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요SPECIAL",
+            "organ": "창업천재단 주식회사",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112588"
         },
         {
             "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전SPECIAL",
@@ -98,13 +105,6 @@
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=109966"
-        },
-        {
-            "title": "2027 RE:SSO 스토리 공모전신규",
-            "organ": "RESSO",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112952"
         }
     ]
 }
