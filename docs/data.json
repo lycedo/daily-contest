@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-30 04:45:47",
+    "last_updated": "2026-12-31 04:51:14",
     "contests": [
         {
             "title": "6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)SPECIAL",
@@ -37,6 +37,13 @@
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112768"
         },
         {
+            "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전SPECIAL",
+            "organ": "개똥이네 놀이터",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112687"
+        },
+        {
             "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AISPECIALIDEA",
             "organ": "뉴테이크",
             "date": "기한없음",
@@ -49,6 +56,13 @@
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112588"
+        },
+        {
+            "title": "2027 협성장학생 선발SPECIAL",
+            "organ": "(재)협성문화재단",
+            "date": "기한없음",
+            "prize": "상세확인",
+            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112523"
         },
         {
             "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전SPECIAL",
@@ -91,20 +105,6 @@
             "date": "기한없음",
             "prize": "상세확인",
             "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=109996"
-        },
-        {
-            "title": "[EASTPAK] EASTPAK PACKERS 모집신규",
-            "organ": "이스트팩",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113153"
-        },
-        {
-            "title": "마포구학교밖청소년지원센터 정서멘토링 온기종기 6기 멘토 모집신규",
-            "organ": "마포구학교밖청소년지원센터",
-            "date": "기한없음",
-            "prize": "상세확인",
-            "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113152"
         }
     ]
 }
